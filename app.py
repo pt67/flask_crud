@@ -20,6 +20,8 @@ from datetime import date
 
 import sqlite3
 
+import utils.transport
+import utils.session
 con = sqlite3.connect("database.sqlite")
 #%%
 app = Flask(__name__)
